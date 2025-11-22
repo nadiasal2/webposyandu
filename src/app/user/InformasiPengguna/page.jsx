@@ -1,12 +1,9 @@
 'use client';
 
-import * as React from 'react';
-import * as Yup from 'yup';
-import { useRouter } from 'next/navigation';
-import { Formik, Field, Form } from 'formik';
-import { Button } from "@nextui-org/button";
-import { RadioGroup, Radio, Textarea } from "@nextui-org/react";
 import InputField from '@/components/InputFIeld/InputField';
+import { Form, Formik } from 'formik';
+import { useRouter } from 'next/navigation';
+import * as Yup from 'yup';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -81,7 +78,6 @@ export const Informasi = () => {
               required={true}
             />
           </div>
-
         </Form>
       )}
     </Formik>
